@@ -83,7 +83,8 @@ def sync():
         + "</urlset>\n", encoding="utf-8")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     # every page on disk must be listed, so nothing ships without metadata
-    on_disk = {str(p.relative_to(ROOT)).replace("\\", "/") for p in ROOT.rglob("*.html")}
+    # google*.html are Search Console verification files: keep them, never rewrite them
+    on_disk = {str(p.relative_to(ROOT)).replace("\\", "/") for p in ROOT.rglob("*.html") if not p.name.startswith("google")}
     assert on_disk == set(PAGES), f"unlisted or missing pages: {on_disk ^ set(PAGES)}"
     print(f"synced {len(PAGES)} pages")
 
