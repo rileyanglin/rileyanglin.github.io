@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rileyanglin.github.io/sitemap.xml
