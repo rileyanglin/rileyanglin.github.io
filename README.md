@@ -19,7 +19,11 @@ Plain HTML, CSS and a little JavaScript. No build step, no frameworks, no extern
 
 ## Updating the site
 
-1. **Add a journal entry:** copy an `<article class="entry">` block in `journal.html`, put it at the top, and change the date, tags and text. Optionally update the three "Latest from the bench" cards in `index.html`.
+**Quickest way (browser only):** open the file on github.com, press the pencil icon, edit, then "Commit changes". The live site updates in about a minute. Good for journal entries, text fixes and status changes.
+
+**From this PC:** edit the files in `Documents\GitHub\rileyanglin.github.io`, preview with `python -m http.server 8086`, then `git add -A`, `git commit -m "what changed"`, `git push`. Needed for adding photos, new pages or nav changes.
+
+1. **Add a journal entry:** copy the commented template at the top of the entries in `journal.html`, remove the comment markers, put it above the newest entry, and change the date, tags and text. Optionally update the three "Latest from the bench" cards in `index.html`.
 2. **Add a project:** copy an existing page in `projects/`, add it to `PAGES` in `tools/layout.py`, add an `archive-item` to `index.html`, then run `python tools/layout.py`.
 3. **Change the navigation, footer links or contact details:** edit `NAV` or `CONTACT` in `tools/layout.py` and run it.
 4. **Add photos:** use only my own photos. Before adding, strip metadata and blur licence plates, VINs and house numbers. Resize to at most 1600 px. Record the source in `MEDIA_INDEX.md`.
