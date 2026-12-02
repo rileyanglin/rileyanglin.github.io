@@ -61,6 +61,13 @@ Every photo, screenshot and video here is my own. No AI-generated images. Video 
 - accent-brake-reveal-poster.jpg: frame at 5.5 s of the above
 - Not used yet: IMG_9662, IMG_9689, IMG_9698, IMG_9699, 4B060732-C6E9-4EDE-B82D-154097B4E21D.mov (shakier process clips; candidates for social media)
 
+## Civic respray (added 2026-12-02)
+
+- civic-paint-booth.jpg: 5bb7948e-19bf-40d1-b719-cc837daa4fa5.JPG (Riley approved showing his face)
+- civic-sanding.mp4: IMG_6346.MOV, 14-24 s, re-encoded to H.264 540 px, audio and all metadata (including GPS) removed
+- civic-sanding-poster.jpg: frame at 4 s of the above
+- Not used: d6879300-...JPG (night, respirator; shows house and street), IMG_6288.MOV (brake job with friends; needs their OK)
+
 ## Data
 
 - The OBD Lab chart uses only time-relative RPM samples from log s0029 (no VIN, ECU identifiers or location).

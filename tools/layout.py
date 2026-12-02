@@ -18,7 +18,7 @@ PAGES = {
     "404.html": ("Page not found", "This page does not exist.", "media/og-image.jpg"),
     "projects/rev86.html": ("Rev86 — GR86 rev-matching coach", "An ESP32 listens to the GR86 CAN bus, grades every shift and serves a phone dashboard with XP and challenges.", "media/rev-live.jpg"),
     "projects/obd-lab.html": ("OBD Lab — ESP32 diagnostic platform", "Custom ESP32-S3 logger and iPhone app for investigating a real engine fault: Bluetooth, unattended start capture and signed updates.", "media/obd-board.jpg"),
-    "projects/civic-restoration.html": ("2009 Honda Civic EX-L restoration", "Bought for $3,100, repaired and refinished, sold for $8,200.", "media/civic-after.jpg"),
+    "projects/civic-restoration.html": ("2009 Honda Civic EX-L restoration", "Bought for $3,100, repaired and repainted it myself, sold for $8,200.", "media/civic-after.jpg"),
     "projects/bmw-repair.html": ("2007 BMW 328i front-end collision repair", "Rebuilding a damaged front end: hood, headlights, cooling stack and accessory drive.", "media/bmw-before.jpg"),
     "projects/accent-paintwork.html": ("2013 Hyundai Accent bodywork and paint", "Surface preparation and paint refinishing on a 2013 Hyundai Accent.", "media/accent-blue.jpg"),
     "projects/accent-projectors.html": ("Accent projector headlight conversion", "Opening factory headlight housings, fitting bi-LED projectors and solving H4 wiring with diodes.", "media/projector-test.jpg"),
