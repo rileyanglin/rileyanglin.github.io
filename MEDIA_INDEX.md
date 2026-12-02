@@ -53,6 +53,14 @@ Every photo, screenshot and video here is my own. No AI-generated images. Video 
 - sign-garage.jpg: IMG_0184.jpeg
 - Not used: IMG_9916 (blurry, partly blocked). The concept image that inspired the build was AI-generated and is not published.
 
+## 2013 Accent rear brakes (May 2026, added 2026-12-02)
+
+- accent-brake-before.jpg: IMG_9690.jpeg
+- accent-brake-after.jpg: IMG_9720.jpeg
+- accent-brake-reveal.mp4: IMG_9722.MOV, re-encoded to H.264 540 px, audio and all metadata (including GPS) removed
+- accent-brake-reveal-poster.jpg: frame at 5.5 s of the above
+- Not used yet: IMG_9662, IMG_9689, IMG_9698, IMG_9699, 4B060732-C6E9-4EDE-B82D-154097B4E21D.mov (shakier process clips; candidates for social media)
+
 ## Data
 
 - The OBD Lab chart uses only time-relative RPM samples from log s0029 (no VIN, ECU identifiers or location).

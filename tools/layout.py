@@ -22,6 +22,7 @@ PAGES = {
     "projects/bmw-repair.html": ("2007 BMW 328i front-end collision repair", "Rebuilding a damaged front end: hood, headlights, cooling stack and accessory drive.", "media/bmw-before.jpg"),
     "projects/accent-paintwork.html": ("2013 Hyundai Accent bodywork and paint", "Surface preparation and paint refinishing on a 2013 Hyundai Accent.", "media/accent-blue.jpg"),
     "projects/accent-projectors.html": ("Accent projector headlight conversion", "Opening factory headlight housings, fitting bi-LED projectors and solving H4 wiring with diodes.", "media/projector-test.jpg"),
+    "projects/accent-rear-brakes.html": ("2013 Accent rear brakes and rust treatment", "Stripped to the knuckle, cleaned, new rotors, calipers and pads, protected with Fluid Film.", "media/accent-brake-after.jpg"),
     "projects/headlight-restoration.html": ("Headlight restorations", "Restored headlight lenses across multiple vehicles.", "media/lamp-red-civic.jpg"),
     "projects/plate-mount.html": ("GR86 no-drill licence plate mount", "A bent aluminium bracket with stainless hardware: about $40–50 instead of a $120 commercial mount.", "media/mount-front.jpg"),
     "projects/honda-sign.html": ("Backlit Honda garage sign", "A garage wall sign with letters chiselled out of wood by hand and a red LED backlight.", "media/sign-lit.jpg"),
