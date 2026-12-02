@@ -63,7 +63,7 @@ Every photo, screenshot and video here is my own. No AI-generated images. Video 
 
 ## Civic respray (added 2026-12-02)
 
-- civic-paint-booth.jpg: 5bb7948e-19bf-40d1-b719-cc837daa4fa5.JPG (Riley approved showing his face)
+- civic-paint-booth.jpg: 5bb7948e-19bf-40d1-b719-cc837daa4fa5.JPG (face shown with Riley's approval)
 - civic-sanding.mp4: IMG_6346.MOV, 14-24 s, re-encoded to H.264 540 px, audio and all metadata (including GPS) removed
 - civic-sanding-poster.jpg: frame at 4 s of the above
 - Not used: d6879300-...JPG (night, respirator; shows house and street), IMG_6288.MOV (brake job with friends; needs their OK)
