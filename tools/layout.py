@@ -24,6 +24,7 @@ PAGES = {
     "projects/accent-projectors.html": ("Accent projector headlight conversion", "Opening factory headlight housings, fitting bi-LED projectors and solving H4 wiring with diodes.", "media/projector-test.jpg"),
     "projects/headlight-restoration.html": ("Headlight restorations", "Restored headlight lenses across multiple vehicles.", "media/lamp-red-civic.jpg"),
     "projects/plate-mount.html": ("GR86 no-drill licence plate mount", "A bent aluminium bracket with stainless hardware: about $40–50 instead of a $120 commercial mount.", "media/mount-front.jpg"),
+    "projects/honda-sign.html": ("Backlit Honda garage sign", "A garage wall sign with letters chiselled out of wood by hand and a red LED backlight.", "media/sign-lit.jpg"),
     "projects/cutting-board.html": ("Adaptive cutting board", "A university team project: a one-handed food preparation aid developed with a stroke survivor.", "media/og-image.jpg"),
 }
 

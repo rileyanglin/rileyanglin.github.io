@@ -45,6 +45,14 @@ Every photo, screenshot and video here is my own. No AI-generated images. Video 
 - rpmlore-diff.jpg: RPM Lore differential animation (n040D4E4gWp9yZ2xeTcEyg.mp4) at 6 s; my own animation, labelled as such
 - og-image.jpg: social preview composed from rev-car.jpg and rev-live.jpg
 
+## Backlit Honda sign (May 2026, added 2026-12-02)
+
+- sign-chiselled.jpg: IMG_9959.jpeg
+- sign-primed.jpg: IMG_9960.jpeg
+- sign-lit.jpg: IMG_9974.jpeg
+- sign-garage.jpg: IMG_0184.jpeg
+- Not used: IMG_9916 (blurry, partly blocked). The concept image that inspired the build was AI-generated and is not published.
+
 ## Data
 
 - The OBD Lab chart uses only time-relative RPM samples from log s0029 (no VIN, ECU identifiers or location).
